@@ -1,4 +1,4 @@
-***IDEA
+***IDEA***
 
 - user generated domains via regex
 - database mysql -> should work 100% on client server
@@ -8,41 +8,38 @@
 **QUESTION**
 
 - what language is used in templates?
-~ how exactly do generic views work?
+- how exactly do generic views work?
 
-commands:
+***COMMANDS***
 
 python manage.py migrate		- take all unapplied migrations and run them against the database 
 python manage.py makemigrations polls	- make a migration
 python manage.py sqlmigrate polls 0001	- preview what sql migration will look like
 python manage.py check 			- this checks for any problems in your project without making migrations or touching the database.
 
-
-
-
-Templates:
+***LAYOUT***
+**Templates**
 
 about
-map		(?)
+map	(?)
 posts	(public)
 images	(private)
 
+**Views**
 
-Views:
-
-PostsView
+_PostsView_
 - get_queryset(...)[20:]
 - get_queryset(...)[50:]
 - detail -> author + publisher info
 
-ImagesView
+_ImagesView_
 - get_queryset(...)[all] (how to? maybe template -> button: "show more")
 - detail
 
-PublishImageView
+_PublishImageView_
 
 
-<b>Static:</b>
+**Static:**
 
 base.html
 nav.html
