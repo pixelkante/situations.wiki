@@ -14,9 +14,8 @@
 
 python manage.py migrate		- take all unapplied migrations and run them against the database
 python manage.py makemigrations polls	- make a migration
-
-- python manage.py sqlmigrate polls 0001	- preview what sql migration will look like</br>
-- python manage.py check 			- this checks for any problems in your project without making migrations or touching the database.</br>
+python manage.py sqlmigrate polls 0001	- preview what sql migration will look like
+python manage.py check 			- this checks for any problems in your project without making migrations or touching the database.</br>
 
 # LAYOUT
 
