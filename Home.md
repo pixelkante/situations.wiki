@@ -1,4 +1,4 @@
-***IDEA***
+**IDEA**
 
 - user generated domains via regex
 - database mysql -> should work 100% on client server
@@ -10,14 +10,15 @@
 - what language is used in templates?
 - how exactly do generic views work?
 
-***COMMANDS***
+**COMMANDS**
 
 python manage.py migrate		- take all unapplied migrations and run them against the database 
 python manage.py makemigrations polls	- make a migration
 python manage.py sqlmigrate polls 0001	- preview what sql migration will look like
 python manage.py check 			- this checks for any problems in your project without making migrations or touching the database.
 
-***LAYOUT***
+**LAYOUT**
+
 **Templates**
 
 about
