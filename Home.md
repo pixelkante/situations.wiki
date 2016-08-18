@@ -1,11 +1,11 @@
-idea:
+***IDEA
 
 - user generated domains via regex
 - database mysql -> should work 100% on client server
 - a LOT of the tutorial is basically copy paste for situations
 - tdd = nice?
 
-question:
+**QUESTION**
 
 - what language is used in templates?
 ~ how exactly do generic views work?
