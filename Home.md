@@ -31,18 +31,18 @@ images	(private)
 Views:
 
 PostsView
-	- get_queryset(...)[20:]
-	- get_queryset(...)[50:]
-	- detail -> author + publisher info
+- get_queryset(...)[20:]
+- get_queryset(...)[50:]
+- detail -> author + publisher info
 
 ImagesView
-	- get_queryset(...)[all] (how to? maybe template -> button: "show more")
-	- detail
+- get_queryset(...)[all] (how to? maybe template -> button: "show more")
+- detail
 
 PublishImageView
 
 
-Static:
+<b>Static:</b>
 
 base.html
 nav.html
